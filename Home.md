@@ -5,4 +5,4 @@
 1. Monitoring for new sources of open/linked data
 1. Something covering the categories of open/linked data - taxonomies
 1. Research techniques + code
-1. 1. What's here?
+  1. What's here?
